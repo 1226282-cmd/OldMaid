@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>ババ抜きマルチプレイ - ロビー</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1>🎴 ババ抜きマルチプレイ 🎴</h1>
+
+  <div id="lobby">
+    <h2>対戦人数を選んでください</h2>
+    <div id="playerSelect">
+      <button class="select-btn" data-num="2">2人でプレイ</button>
+      <button class="select-btn" data-num="3">3人でプレイ</button>
+      <button class="select-btn" data-num="4">4人でプレイ</button>
+    </div>
+    <div id="status"></div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="js/lobby.js"></script>
+</body>
+</html>

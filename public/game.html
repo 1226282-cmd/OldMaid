@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>ババ抜き - 対戦中</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="/socket.io/socket.io.js"></script>
+</head>
+<body>
+  <h1>ババ抜き</h1>
+
+  <div id="gameArea">
+    <div class="hand" id="opponentHand">
+      <div class="hand-label">相手の手札</div>
+    </div>
+
+    <div class="discard" id="discardPile">
+      <div class="hand-label">捨て札</div>
+    </div>
+
+    <div class="hand" id="playerHand">
+      <div class="hand-label">あなたの手札</div>
+    </div>
+  </div>
+
+  <div id="status"></div>
+  <div id="winnerMessage"></div>
+
+  <script src="js/game.js"></script>
+</body>
+</html>
